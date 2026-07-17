@@ -1,0 +1,18 @@
+{
+  "name": "crawl-muabanNet",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Web crawler using Puppeteer",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.8.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-real-browser": "^1.4.4",
+    "xlsx": "^0.18.5"
+  }
+}
